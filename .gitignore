@@ -1,0 +1,9 @@
+data/
+*.csv
+*.zip
+__pycache__/
+.idea/
+.venv/
+output/
+*.pyc
+.DS_Store
